@@ -1,0 +1,22 @@
+{
+  "name": "desislug",
+  "version": "1.0.0",
+  "description": "Universal multilingual slug generator supporting Bangla, Hindi and more.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "slug",
+    "slugify",
+    "multilingual slug",
+    "bangla slug",
+    "hindi slug",
+    "seo",
+    "desislug"
+  ],
+  "author": "Khairul Islam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khairul1036/desislug"
+  }
+}
